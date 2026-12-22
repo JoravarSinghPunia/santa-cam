@@ -1,0 +1,11 @@
+# set-up and downloads
+.env/
+.setup/
+__pycache__/
+assets/rvm.onnx
+assets/rvm.onnx.part
+
+# personal: your room photo and camera choice
+empty_room.png
+settings.json
+.DS_Store

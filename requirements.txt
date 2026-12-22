@@ -1,0 +1,12 @@
+mediapipe==0.10.21
+onnxruntime==1.20.1
+numpy==1.26.4
+opencv-contrib-python==4.10.0.84
+pillow
+pyvirtualcam==0.15.0
+pyobjc-core==11.0; sys_platform == 'darwin'
+pyobjc-framework-Cocoa==11.0; sys_platform == 'darwin'
+pyobjc-framework-CoreAudio==11.0; sys_platform == 'darwin'
+pyobjc-framework-CoreMedia==11.0; sys_platform == 'darwin'
+pyobjc-framework-Quartz==11.0; sys_platform == 'darwin'
+pyobjc-framework-AVFoundation==11.0; sys_platform == 'darwin'
