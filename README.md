@@ -15,19 +15,6 @@ Works with Microsoft Teams, Zoom, Google Meet and anything else that lets you pi
 
 ---
 
-## Contents
-
-- [What happens](#what-happens)
-- [What you need](#what-you-need)
-- [Install](#install)
-- [Before you film](#before-you-film)
-- [Gestures](#gestures)
-- [Controls](#controls)
-- [Using it in Teams, Zoom or Meet](#using-it-in-teams-zoom-or-meet)
-- [Troubleshooting](#troubleshooting)
-- [How it works](#how-it-works)
-- [Credits and licence](#credits-and-licence)
-
 ## What happens
 
 | | You do | On camera |
@@ -132,34 +119,6 @@ You should see yourself with snow falling. You don't have to join a call: the pr
 | The hat floats in mid-air | Click the top of your chair in the controls window |
 | The snap doesn't trigger | Keep your whole hand in shot, facing the camera, and wait for **snap armed** before snapping. Or press **Space** |
 | Low frame rate | Close other apps. On slower Macs it switches to a lighter cut-out automatically |
-
-## How it works
-
-```mermaid
-flowchart LR
-    cam[Webcam] --> fit[Crop to 1280x720]
-    fit --> matte[Robust Video Matting<br/>cut-out of you]
-    fit --> mp[MediaPipe<br/>hands + face]
-    mp --> g[Snap and salute<br/>detectors]
-    g --> show[Show timeline]
-    matte --> show
-    room[Empty-room photo] --> show
-    show --> obs[OBS Virtual Camera]
-    obs --> call[Teams / Zoom / Meet]
-```
-
-- **Cut-out:** [Robust Video Matting](https://github.com/PeterL1n/RobustVideoMatting) runs on every frame. That's how the sleigh passes behind your head and how you dissolve away.
-- **Gestures:** [MediaPipe Hands](https://developers.google.com/mediapipe) gives 21 points per hand. A snap is the thumb and middle finger touching, then the middle finger whipping into the palm. A salute is a flat hand with its fingertips at your temple.
-- **Vanishing:** the frame you salute on is broken into about 11,000 pixel "snowflakes", coloured from your actual picture. The empty-room photo shows through where you were.
-- **Art:** every sprite (Santa, reindeer, sleigh, hat) is drawn pixel by pixel in [`sprites.py`](sprites.py). No image files.
-
-| File | What's in it |
-|---|---|
-| `santa_cam.py` | Camera, windows, keys and the main loop |
-| `show.py` | The whole animation timeline: sleigh path, Santa, vanish, hat, TV static, end screen |
-| `gestures.py` | Snap and salute detectors |
-| `sprites.py` | The pixel-art cast |
-| `cameras.py` | Picks a real webcam and skips iPhones and virtual cameras |
 
 ## Credits and licence
 
