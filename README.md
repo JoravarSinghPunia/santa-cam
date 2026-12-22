@@ -171,4 +171,4 @@ It stands on:
 - [MediaPipe](https://github.com/google-ai-edge/mediapipe) by Google, Apache 2.0.
 - [OpenCV](https://opencv.org), [pyvirtualcam](https://github.com/letmaik/pyvirtualcam) and [OBS Studio](https://obsproject.com).
 
-If you post something made with it, I'd love to see it. 🎄
+If you post something made with it, tag me on Insta @joravarsinghpunia love to see it. 🎄
